@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+opencv-python
+pillow
+torch
+torchvision
+jupyter
+ipykernel
+streamlit>=1.66.0
+streamlit-autorefresh

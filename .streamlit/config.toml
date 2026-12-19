@@ -1,0 +1,37 @@
+[server]
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+font = "sans-serif"
+headingFont = "sans-serif"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["2.25rem", "1.75rem", "1.35rem", "1.1rem", "1rem", "0.875rem"]
+headingFontWeights = [700, 700, 650, 600, 600, 500]
+paddingTop = "2rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#315FE8"
+backgroundColor = "#EEF4FF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172B4D"
+linkColor = "#315FE8"
+borderColor = "#D8E4F5"
+codeBackgroundColor = "#E8F0FF"
+
+[theme.dark]
+primaryColor = "#9AAEFF"
+backgroundColor = "#101A30"
+secondaryBackgroundColor = "#192641"
+textColor = "#F1F5FF"
+linkColor = "#B8C7FF"
+borderColor = "#34486D"
+codeBackgroundColor = "#192641"
